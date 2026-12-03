@@ -1,58 +1,6 @@
 {
   "entrySpaceId": "6ba76f63-6c44-4a77-911a-a3051da494d5",
   "objects": {
-    "87e77709-e9d0-4517-8489-eb822fa92885": {
-      "components": {
-        "__inre_aparicion__": {
-          "id": "__inre_aparicion__",
-          "name": "inre-aparicion",
-          "parameters": {
-            "cubo": 0.664,
-            "demora": 0,
-            "esGltf": false,
-            "esTextura": true,
-            "esVideo": true
-          }
-        }
-      },
-      "geometry": {
-        "type": "plane",
-        "width": 1,
-        "height": 0.5625
-      },
-      "id": "87e77709-e9d0-4517-8489-eb822fa92885",
-      "material": {
-        "type": "video",
-        "color": "#ffffff",
-        "textureSrc": {
-          "type": "asset",
-          "asset": "assets/Turquoise_character_speaking_Lat__347f62a3.mp4"
-        }
-      },
-      "name": "Turquoise_character_speaking_Lat__347f62a3",
-      "order": 0.4207856969721604,
-      "parentId": "b4e7faa8-4933-4ba2-b883-e2599e326f79",
-      "position": [
-        0,
-        -5.551115123125783e-17,
-        0.081
-      ],
-      "rotation": [
-        0,
-        0,
-        0,
-        1
-      ],
-      "scale": [
-        1,
-        1,
-        1
-      ],
-      "videoControls": {
-        "loop": true,
-        "paused": false
-      }
-    },
     "9b9731bb-16e6-4a02-8e76-a52805aef02a": {
       "camera": {
         "type": "perspective",
@@ -175,6 +123,58 @@
         1,
         1
       ]
+    },
+    "e204bc92-c26f-4948-b3a3-fb5a2dc53d55": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.664,
+            "demora": 0,
+            "esGltf": false,
+            "esTextura": true,
+            "esVideo": true
+          }
+        }
+      },
+      "geometry": {
+        "type": "plane",
+        "width": 1,
+        "height": 0.5625
+      },
+      "id": "e204bc92-c26f-4948-b3a3-fb5a2dc53d55",
+      "material": {
+        "type": "video",
+        "color": "#ffffff",
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/Turquoise_character_speaking_Lat__347f62a3.mp4"
+        }
+      },
+      "name": "Turquoise_character_speaking_Lat__347f62a3",
+      "order": 0.31989198821000797,
+      "parentId": "b4e7faa8-4933-4ba2-b883-e2599e326f79",
+      "position": [
+        0,
+        -5.551115123125783e-17,
+        0.081
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "videoControls": {
+        "loop": true,
+        "paused": false
+      }
     }
   },
   "spaces": {
